@@ -23,6 +23,7 @@ trading-desk/
   RULES.md            operator's standing rules (MASTER DESK)
   INDEX.md            every idea ever reviewed, incl. rejected — never deleted
   DESK.md             roster + verification log
+  roster/             each specialist's own role acknowledgement
   templates/          blank stage files
   reviews/<YYYYMMDD-HHMM>-<instrument>-<direction>/
       RULES.md  MARKET.md  RESEARCH.md  LEVELS.md  RISKS.md  TRADE.md  DECISION.md  HANDOFF_LOG.md
